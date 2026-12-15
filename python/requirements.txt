@@ -1,0 +1,5 @@
+numpy>=1.22
+scipy>=1.9
+nibabel>=3.0
+joblib>=1.1        # only for N_JOBS > 1
+# scikit-learn>=1.2  # only for vqt_model='gbt'
